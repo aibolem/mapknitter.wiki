@@ -10,6 +10,55 @@ https://archive.org/details/@lev_george_twittquist_mirakli
 
 https://aibolem.github.io/mapknitter/app/views/map/leaflet.html
 
+[Welcome to the mapknitter wiki!](https://github.com/aibolem/mapknitter/wiki/)
+
+https://archive.org/details/
+
+
+20250218 heute meine mutters geburtstag, sie würden 91 sein! Zum der Mutter gewidmet! Så väl i mitt multikulturellt Vinstitutfamiljet, då flera unklar och tanter var språkfylologer hos Indiska, Pesiska, Rysska, Tysska, Engelska, Sumeriska, Nordisc och mm enad språckdialeckter ... frau mutter var just Tyskveten. Av mig uPpfint att så väl ÖSTERIKET eller AUSTEREICH = [Automatiska SPEECH TÅLKNING ERREICHT och på de andra planeter: AUS TER E ICH], då deitslän eller DER BUNDESREPUBLIC DEUTCHLAND släktning av Vindespubliket jag känner bra med mitt käraste 'vikarie' kusinan jag skulle ville bli hennes riddarhäst, typ: "mе mимакролебс чими мерæн"ი, vilket missat de jour u₽pdate så kallade "Promenad till RiM" ... om hon skulle även blev Fredmakaren i MOCKBAP stad av Mocikvawebb ... från MozZARTZ, läckaren med classiskt mocik ... 
+
+Jeg kommer att tala på svenska, p.g.a. som jag upptäkt DER BUNDESREPUBLIC DEUTCHLAND [mammas yrkestal i så kallad "gox" ГОКС [Besökfreundlichbehandlingsvinstitutet], vilket menad kvinnors emansipation och besökbehandling igenom: Vinter_Nationalers_Tradition_Vin_st_it_uT"_тОЛИჼАШИ_ТАМАДАВ" och dagens ვოჯახის hАЗЕЙКА roll hos Gästfreundlich kulturer] 
+
+mappknitter av det anpassat bild av RenoIR: Cloude Monet med nyhetstiddning N3BECTNR [ИЗВЕСТИЯRლი] i hand på kartan av det Moskva [MOCKBAP] 
+
+... och nu skulle jag talas med mina vänner och vänninor och вродственников, vilke skulle redan att veta att finns ej kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk uttland, för att allt är enad vie det var skrivet innan folk kommit till det monen eller boende och vridande planett, de skickad olika parabola rörande sputnicar för att stabilisera klimatet och sedan skickades Dvargonautiljus [DBARgОННNАüтიLjus] ... 
+
+https://archive.org/details/mapknitter-1739821792644
+
+mappknitter effectet: https://github.com/aibolem/Leaflet.DistortableImage/wiki/A_MOCKBAP
+
+![image](https://github.com/user-attachments/assets/0e03106b-6670-425b-b23d-0de9f926708a)
+
+för att nå det samma efektet på kartan öppna kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk mk i archivet, altså slå på det [Archive kartan](https://aibolem.github.io/Leaflet.DistortableImage/examples/archive.html) downloaded [mappkitter](https://github.com/aibolem/Leaflet.DistortableImage/blob/gh-pages/examples/AMOCKBAP/mapknitter-1739821792644.json) .JSON file.
+du vill se RenoIR bildet Clou Monet med tiddning N3BECTNR; klick på bild och ställ opacity till 60, sedan klick på låset och enjoy! Nu kan du ändra storleck av det map ... om du vill se permanent mapp kartan då vänta innan jag kodar det och lägger uR ...
+
+TACK!
+
+otroligt att mitt sjätte opPÄ eller från mitt åsiktet barbar vilkets barჼbarn är jag i sjätte generation hette sjöman och läckareჼ JASON, med vilkets skeppet kommit till KOLKHIDA TAok länet BARDOS SKLJAROS {ni kan läsa [Isteriet av det filmscenarion i BiThovgrafiska Morseet på bott шики scenarioჼ](https://en.wikipedia.org/wiki/Bardas_Skleros) O.B.S. det scenario beskriver sagan från STARWORS kallade efterspellade Mithologiet av det *СТАЯR ДВАРg©* }, grundare av mitt byn i Georgien; då vid Soviet tiden plockas så kallad ROSE TEE, ЧÅN ЧАЙ ЧÆ©; Intressant att jag skaffat det Mendelёv P TbIiCS чøი, så kallad [326 OCH BEYONd 00](https://github.com/aibolem/00/wiki/gori_2), då upp till 400 Chemiska Elementer med Isotopbehavior är redan klartbeskrivet, kodad i P TABLE av mig, öpen ibml, vilka elementer bli uppfinnat på BIG ADRON COLLAIDER, TEWATRON och på det linknande stormaskiner vid ÅR 3333, beräknad datan av det AI. 
+
+
+https://archive.org/download/mapknitter-1733248749645
+
+https://archive.org/download/mapknitter-1733246042078
+
+https://archive.org/download/t_db_map/t_db_map.png
+
+https://archive.org/download/dbrein_tt_n/dbrein_tt_n.png
+
+https://archive.org/download/2-n_20241202/2_n.png
+
+https://ia800104.us.archive.org/23/items/2-n_20241202/2_n.png
+
+https://archive.org/details/2-n_20241202
+
+https://archive.org/details/dbrein_tt_n
+
+https://aibolem.github.io/Leaflet.DistortableImage/examples/archive.html?json=https://archive.org/download/mapknitter-1733246042078
+
+
+https://aibolem.github.io/mapknitter/app/views/map/leaflet.html
+
+
 
 ```<html>
 <body>
